@@ -20,7 +20,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git@github.com:rluba/mocha-proshot.git"
+    "url": "git+https://github.com/rluba/mocha-proshot.git"
   },
   "engines": {
     "node": ">=0.10.0"
